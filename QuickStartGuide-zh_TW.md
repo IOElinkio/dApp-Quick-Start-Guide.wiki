@@ -17,6 +17,14 @@
 您可以通過訪問[IOE網站](https://ioelink.net/?lang=zh-TW&page=trade&invite=&)隨時開始交易。 為了操作，你只需要以下工具：
 
 * 在您的電腦上安裝 [Metamask](https://metamask.io/)/ 或在手機上用 [TrustWallet ](https://trustwalletapp.com/) 來安裝乙太幣錢包。
+
+
+# 購買IOE
 * 請在乙太幣錢包中準備要用來購買IOE的ETH。
 * 訪問[IOE交易網站](https://ioelink.net/?lang=zh-TW&page=trade&invite=&)購買IOE代幣如下圖所示。
-查看我們的設置指南，了解您需要的所有內容的分步說明。
+![](https://github.com/IOElinkio/dApp-Quick-Start-Guide/blob/master/buy-zh_TW.jpg?raw=true)
+
+# 販賣IOE
+* 請先購買足夠的IOE。
+* 訪問[IOE交易網站](https://ioelink.net/?lang=zh-TW&page=trade&invite=&)販賣IOE代幣如下圖所示。
+![](https://github.com/IOElinkio/dApp-Quick-Start-Guide/blob/master/buy-zh_TW.jpg?raw=true)
