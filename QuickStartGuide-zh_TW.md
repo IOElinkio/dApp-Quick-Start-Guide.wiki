@@ -12,7 +12,10 @@
 * [領取利息](https://github.com/IOElinkio/dApp-Quick-Start-Guide/wiki/QuickStartGuide-zh_TW#%E9%A0%98%E5%8F%96%E5%88%A9%E6%81%AF)
 * [聯繫我們](https://github.com/IOElinkio/dApp-Quick-Start-Guide/wiki/QuickStartGuide-zh_TW#%E8%81%AF%E7%B9%AB%E6%88%91%E5%80%91)
 
-``
+
+***
+
+
 # 進入交易網站
 可以點這個連結做合約交易 : [合約交易連結](https://ioelink.net/?lang=zh-TW&page=trade&invite=&)
 也可以從首頁 [https://ioelink.net/](https://ioelink.net/)之後點擊"交易",如下圖所示
