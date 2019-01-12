@@ -2,9 +2,9 @@
 [IOE](https://ioelink.net/?lang=zh-TW&page=trade&invite=&)合約購買快速入門指南
 快速跳轉到以下部分：
 
-* 準備工具
-* 遊戲摘要
-* 學到更多
+* [準備工具](https://github.com/IOElinkio/dApp-Quick-Start-Guide/wiki/QuickStartGuide-zh_TW#%E6%BA%96%E5%82%99%E5%B7%A5%E5%85%B7)
+* [購買IOE](https://github.com/IOElinkio/dApp-Quick-Start-Guide/wiki/QuickStartGuide-zh_TW#%E8%B3%BC%E8%B2%B7ioe)
+* [販賣IOE](https://github.com/IOElinkio/dApp-Quick-Start-Guide/wiki/QuickStartGuide-zh_TW#%E8%B2%A9%E8%B3%A3ioe)
 * 魔術區塊鏈技術
 * 聯繫我們
 尋找翻譯？ 我們在這裡有幾個翻譯版本的指南 。 你可以在這裡找到我們的中文指南 ！
@@ -28,3 +28,13 @@
 * 請先購買足夠的IOE。
 * 訪問[IOE交易網站](https://ioelink.net/?lang=zh-TW&page=trade&invite=&)販賣IOE代幣如下圖所示。
 ![](https://github.com/IOElinkio/dApp-Quick-Start-Guide/blob/master/buy-zh_TW.jpg?raw=true)
+
+#領取利息
+只要用戶持有IOE在乙太幣錢包中,每個禮拜都可以依股份獲得交易手續費的分紅
+* 請先購買足夠的IOE。
+* 訪問[IOE交易網站](https://ioelink.net/?lang=zh-TW&page=trade&invite=&)領取利息如下圖所示。
+![](https://github.com/IOElinkio/dApp-Quick-Start-Guide/blob/master/interest-zh_TW.jpg?raw=true)
+
+
+
+
