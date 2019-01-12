@@ -5,24 +5,20 @@
 
 快速跳轉到以下部分：
 
+* 
 * [準備工具](https://github.com/IOElinkio/dApp-Quick-Start-Guide/wiki/QuickStartGuide-zh_TW#%E6%BA%96%E5%82%99%E5%B7%A5%E5%85%B7)
 * [購買IOE](https://github.com/IOElinkio/dApp-Quick-Start-Guide/wiki/QuickStartGuide-zh_TW#%E8%B3%BC%E8%B2%B7ioe)
 * [販賣IOE](https://github.com/IOElinkio/dApp-Quick-Start-Guide/wiki/QuickStartGuide-zh_TW#%E8%B2%A9%E8%B3%A3ioe)
 * [領取利息](https://github.com/IOElinkio/dApp-Quick-Start-Guide/wiki/QuickStartGuide-zh_TW#%E9%A0%98%E5%8F%96%E5%88%A9%E6%81%AF)
+* 聯繫我們
 
-* 進入交易網站
+``
+# 進入交易網站
 可以點這個連結做合約交易 : [合約交易連結](https://ioelink.net/?lang=zh-TW&page=trade&invite=&)
 也可以從首頁 [https://ioelink.net/](https://ioelink.net/)之後點擊"交易",如下圖所示
 ![](https://github.com/IOElinkio/dApp-Quick-Start-Guide/blob/master/goTrading-zh_TW.jpg?raw=true)
 
 
-* 聯繫我們
-尋找翻譯？ 我們在這裡有幾個翻譯版本的指南 。 你可以在這裡找到我們的中文指南 ！
-
-對Team Just有反饋意見嗎？ 如果您有錯誤報告，網站反饋或應用創意，請通過此表單告知我們 ！
-
-想要聯繫？ IOE團隊的[Discord](https://discord.gg/UjDt5mr)或發送電子郵件至[ioelinkio@ioelink.net](mailto:ioelinkio@ioelink.net)
-``
 # 準備工具
 您可以通過訪問[IOE網站](https://ioelink.net/?lang=zh-TW&page=trade&invite=&)隨時開始交易。 為了操作，你只需要以下工具：
 
@@ -45,6 +41,12 @@
 * 訪問[IOE交易網站](https://ioelink.net/?lang=zh-TW&page=trade&invite=&)領取利息如下圖所示。
 ![](https://github.com/IOElinkio/dApp-Quick-Start-Guide/blob/master/interest-zh_TW.jpg?raw=true)
 
+# 聯繫我們
+尋找翻譯？ 我們在這裡有幾個翻譯版本的指南 。 你可以在這裡找到我們的中文指南 ！
+
+對Team Just有反饋意見嗎？ 如果您有錯誤報告，網站反饋或應用創意，請通過此表單告知我們 ！
+
+想要聯繫？ IOE團隊的[Discord](https://discord.gg/UjDt5mr)或發送電子郵件至[ioelinkio@ioelink.net](mailto:ioelinkio@ioelink.net)
 
 
 
