@@ -7,7 +7,7 @@
 * [準備工具](https://github.com/IOElinkio/dApp-Quick-Start-Guide/wiki/QuickStartGuide-zh_TW#%E6%BA%96%E5%82%99%E5%B7%A5%E5%85%B7)
 * [購買IOE](https://github.com/IOElinkio/dApp-Quick-Start-Guide/wiki/QuickStartGuide-zh_TW#%E8%B3%BC%E8%B2%B7ioe)
 * [販賣IOE](https://github.com/IOElinkio/dApp-Quick-Start-Guide/wiki/QuickStartGuide-zh_TW#%E8%B2%A9%E8%B3%A3ioe)
-* 魔術區塊鏈技術
+* [領取利息](https://github.com/IOElinkio/dApp-Quick-Start-Guide/wiki/QuickStartGuide-zh_TW#%E9%A0%98%E5%8F%96%E5%88%A9%E6%81%AF)
 * 聯繫我們
 尋找翻譯？ 我們在這裡有幾個翻譯版本的指南 。 你可以在這裡找到我們的中文指南 ！
 
