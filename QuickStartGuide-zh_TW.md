@@ -1,0 +1,22 @@
+
+[IOE](https://ioelink.net/?lang=zh-TW&page=trade&invite=&)合約購買快速入門指南
+快速跳轉到以下部分：
+
+* 準備工具
+* 遊戲摘要
+* 學到更多
+* 魔術區塊鏈技術
+* 聯繫我們
+尋找翻譯？ 我們在這裡有幾個翻譯版本的指南 。 你可以在這裡找到我們的中文指南 ！
+
+對Team Just有反饋意見嗎？ 如果您有錯誤報告，網站反饋或應用創意，請通過此表單告知我們 ！
+
+想要聯繫？ IOE團隊的[Discord](https://discord.gg/UjDt5mr)或發送電子郵件至[ioelinkio@ioelink.net](mailto:ioelinkio@ioelink.net)
+``
+# 準備工具
+您可以通過訪問[IOE網站](https://ioelink.net/?lang=zh-TW&page=trade&invite=&)隨時開始交易。 為了操作，你只需要以下工具：
+
+* 在您的電腦上安裝 [Metamask](https://metamask.io/)/ 或在手機上用 [TrustWallet ](https://trustwalletapp.com/) 來安裝乙太幣錢包。
+* 請在乙太幣錢包中準備要用來購買IOE的ETH。
+* 訪問[IOE交易網站](https://ioelink.net/?lang=zh-TW&page=trade&invite=&)購買IOE代幣如下圖所示。
+查看我們的設置指南，了解您需要的所有內容的分步說明。
