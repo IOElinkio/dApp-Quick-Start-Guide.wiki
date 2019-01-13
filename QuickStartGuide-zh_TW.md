@@ -52,13 +52,20 @@
 如何成為VIP的一員,請循下面步驟
 1. 到推薦的頁面如下圖所示 ,或直接點此[連結](http://localhost:3000/?page=trade&invite=&hashTag=goGainsReferrals)
 ![](https://github.com/IOElinkio/dApp-Quick-Start-Guide/blob/master/goVip-zh_TW.jpg?raw=true)
-2.至少在錢包中準備 0.02 ETH
-3.取得自己的邀請碼,照下面圖示完成步驟
+2. 至少在錢包中準備 0.02 ETH
+3. 取得自己的邀請碼,照下面圖示完成步驟
 ![](https://github.com/IOElinkio/dApp-Quick-Start-Guide/blob/master/tobeVip-zh_TW.jpg)
-4.分享邀請連結給要分享的朋友,透過此連結購買成功,就會永久成為推薦用戶,該用戶也可以獲得33.33%的手續費回饋
+4. 分享邀請連結給要分享的朋友,透過此連結購買成功,就會永久成為推薦用戶,該用戶也可以獲得33.33%的手續費回饋
 ![](https://github.com/IOElinkio/dApp-Quick-Start-Guide/blob/master/shareVip-zh_TW.jpg)
 
-# 獲得推薦連結
+# 推薦連結分享給朋友
+1. 只要是透過推薦連結購買IOE可獲得33.33%的手續費折購,推薦方也可以獲得33.33%推薦獎金
+2. 將推薦連結用瀏覽器打開,並確定連結有推薦碼
+![](https://github.com/IOElinkio/dApp-Quick-Start-Guide/blob/master/shareLink-zh_TW.jpg)
+3. 確定後去[購買IOE](https://github.com/IOElinkio/dApp-Quick-Start-Guide/wiki/QuickStartGuide-zh_TW#%E8%B3%BC%E8%B2%B7ioe)
+就可以成為有推薦優惠的用戶
+
+
 
 # 聯繫我們
 尋找翻譯？ 我們在這裡有幾個翻譯版本的指南 。 你可以在這裡找到我們的中文指南 ！
