@@ -5,14 +5,16 @@
 
 快速跳转到以下部分：
 
-* [进入交易网站](https://github.com/IOElinkio/dApp-Quick-Start-Guide/wiki/QuickStartGuide-zh_TW#%E9%80%B2%E5%85%A5%E4%BA%A4% E6%98%93%E7%B6%B2%E7%AB%99)
-* [准备工具](https://github.com/IOElinkio/dApp-Quick-Start-Guide/wiki/QuickStartGuide-zh_TW#%E6%BA%96%E5%82%99%E5%B7%A5%E5 %85%B7)
-* [购买IOE](https://github.com/IOElinkio/dApp-Quick-Start-Guide/wiki/QuickStartGuide-zh_TW#%E8%B3%BC%E8%B2%B7ioe)
-* [贩卖IOE](https://github.com/IOElinkio/dApp-Quick-Start-Guide/wiki/QuickStartGuide-zh_TW#%E8%B2%A9%E8%B3%A3ioe)
-* [领取利息](https://github.com/IOElinkio/dApp-Quick-Start-Guide/wiki/QuickStartGuide-zh_TW#%E9%A0%98%E5%8F%96%E5%88%A9%E6 %81%AF)
-* [加入VIP并享有推奖奖金](https://github.com/IOElinkio/dApp-Quick-Start-Guide/wiki/QuickStartGuide-zh_TW#%E5%8A%A0%E5%85%A5vip%E4% B8%A6%E4%BA%AB%E6%9C%89%E6%8E%A8%E7%8D%8E%E7%8D%8E%E9%87%91)
-* [推荐连结分享给朋友](https://github.com/IOElinkio/dApp-Quick-Start-Guide/wiki/QuickStartGuide-zh_TW#%E6%8E%A8%E8%96%A6%E9%80% A3%E7%B5%90%E5%88%86%E4%BA%AB%E7%B5%A6%E6%9C%8B%E5%8F%8B)
-* [联系我们](https://github.com/IOElinkio/dApp-Quick-Start-Guide/wiki/QuickStartGuide-zh_TW#%E8%81%AF%E7%B9%AB%E6%88%91%E5 %80%91)
+* [进入交易网站](https://github.com/IOElinkio/dApp-Quick-Start-Guide/wiki/QuickStartGuide-zh#%E8%BF%9B%E5%85%A5%E4%BA%A4%E6%98%93%E7%BD%91%E7%AB%99)
+* [准备工具](https://github.com/IOElinkio/dApp-Quick-Start-Guide/wiki/QuickStartGuide-zh#%E5%87%86%E5%A4%87%E5%B7%A5%E5%85%B7)
+* [购买IOE](https://github.com/IOElinkio/dApp-Quick-Start-Guide/wiki/QuickStartGuide-zh#%E8%B4%AD%E4%B9%B0ioe)
+* [贩卖IOE](https://github.com/IOElinkio/dApp-Quick-Start-Guide/wiki/QuickStartGuide-zh#%E8%B4%A9%E5%8D%96ioe)
+* [领取利息](https://github.com/IOElinkio/dApp-Quick-Start-Guide/wiki/QuickStartGuide-zh#%E9%A2%86%E5%8F%96%E5%88%A9%E6%81%AF)
+* [加入VIP并享有推奖奖金](https://github.com/IOElinkio/dApp-Quick-Start-Guide/wiki/QuickStartGuide-zh#%E5%8A%A0%E5%85%A5vip%E5%B9%B6%E4%BA%AB%E6%9C%89%E6%8E%A8%E5%A5%96%E5%A5%96%E9%87%91)
+* [推荐连结分享给朋友](https://github.com/IOElinkio/dApp-Quick-Start-Guide/wiki/QuickStartGuide-zh#%E6%8E%A8%E8%8D%90%E8%BF%9E%E7%BB%93%E5%88%86%E4%BA%AB%E7%BB%99%E6%9C%8B%E5%8F%8B)
+* [提领推荐奖金](https://github.com/IOElinkio/dApp-Quick-Start-Guide/wiki/QuickStartGuide-zh#%E6%8F%90%E9%A2%86%E6%8E%A8%E8%8D%90%E5%A5%96%E9%87%91)
+* [金流分布和手续费](https://github.com/IOElinkio/dApp-Quick-Start-Guide/wiki/QuickStartGuide-zh#%E9%87%91%E6%B5%81%E5%88%86%E5%B8%83%E5%92%8C%E6%89%8B%E7%BB%AD%E8%B4%B9)
+* [联系我们](https://github.com/IOElinkio/dApp-Quick-Start-Guide/wiki/QuickStartGuide-zh#%E8%81%94%E7%B3%BB%E6%88%91%E4%BB%AC)
 
 
 ***
