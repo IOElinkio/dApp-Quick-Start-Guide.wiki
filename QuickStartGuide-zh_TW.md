@@ -91,7 +91,7 @@
 
 想要聯繫？ IOE團隊的[Discord](https://discord.gg/UjDt5mr)或發送電子郵件至[ioelinkio@ioelink.net](mailto:ioelinkio@ioelink.net)
 
-或是其他聯絡方式 : [其他聯絡方式](http://localhost:3000/?lang=zh-TW&page=trade&invite=&hashTag=goAbout)
+或是其他聯絡方式 : [其他聯絡方式](http://ioelink.net/?lang=zh-TW&page=trade&invite=&hashTag=goAbout)
 
 
 
