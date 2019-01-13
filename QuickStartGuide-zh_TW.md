@@ -22,7 +22,7 @@
 有以下兩種方法:
 * 可以點這個連結做合約交易 : [合約交易連結](https://ioelink.net/?lang=zh-TW&page=trade&invite=&)
 * 也可以從首頁 [https://ioelink.net/](https://ioelink.net/)之後點擊"交易",如下圖所示
-![](https://github.com/IOElinkio/dApp-Quick-Start-Guide/blob/master/goTrading-zh_TW.jpg?raw=true)
+![](https://github.com/IOElinkio/dApp-Quick-Start-Guide/blob/master/img-zh_TW/goTrading-zh_TW.jpg?raw=true)
 
 
 # 準備工具
@@ -34,18 +34,20 @@
 # 購買IOE
 * 請在乙太幣錢包中準備要用來購買IOE的ETH。
 * 訪問[IOE交易網站](https://ioelink.net/?lang=zh-TW&page=trade&invite=&)購買IOE代幣如下圖所示。
-![](https://github.com/IOElinkio/dApp-Quick-Start-Guide/blob/master/buy-zh_TW.jpg?raw=true)
+![](https://github.com/IOElinkio/dApp-Quick-Start-Guide/blob/master/img-zh_TW/buy-zh_TW.jpg?raw=true)
+
+
 
 # 販賣IOE
 * 請先購買足夠的IOE。
 * 訪問[IOE交易網站](https://ioelink.net/?lang=zh-TW&page=trade&invite=&)販賣IOE代幣如下圖所示。
-![](https://github.com/IOElinkio/dApp-Quick-Start-Guide/blob/master/buy-zh_TW.jpg?raw=true)
+![](https://github.com/IOElinkio/dApp-Quick-Start-Guide/blob/master/img-zh_TW/buy-zh_TW.jpg?raw=true)
 
 # 領取利息
 只要用戶持有IOE在乙太幣錢包中,每個禮拜都可以依股份獲得交易手續費的分紅
 * 請先購買足夠的IOE。
 * 訪問[IOE交易網站](https://ioelink.net/?lang=zh-TW&page=trade&invite=&)領取利息如下圖所示。
-![](https://github.com/IOElinkio/dApp-Quick-Start-Guide/blob/master/interest-zh_TW.jpg?raw=true)
+![](https://github.com/IOElinkio/dApp-Quick-Start-Guide/blob/master/img-zh_TW/interest-zh_TW.jpg?raw=true)
 
 # 加入VIP並享有推獎獎金
 加入IOE的VIP系統可以有以下優惠
@@ -53,23 +55,23 @@
 * 之後可以推薦用戶加入，本身可以獲得推薦的用戶手續費的33.33%當紅利獎金
 如何成為VIP的一員,請循下面步驟
 1. 到推薦的頁面如下圖所示 ,或直接點此[連結](http://localhost:3000/?page=trade&invite=&hashTag=goGainsReferrals)
-![](https://github.com/IOElinkio/dApp-Quick-Start-Guide/blob/master/goVip-zh_TW.jpg?raw=true)
+![](https://github.com/IOElinkio/dApp-Quick-Start-Guide/blob/master/img-zh_TW/goVip-zh_TW.jpg?raw=true)
 2. 至少在錢包中準備 0.02 ETH
 3. 取得自己的邀請碼,照下面圖示完成步驟
-![](https://github.com/IOElinkio/dApp-Quick-Start-Guide/blob/master/tobeVip-zh_TW.jpg)
+![](https://github.com/IOElinkio/dApp-Quick-Start-Guide/blob/master/img-zh_TW/tobeVip-zh_TW.jpg)
 4. 分享邀請連結給要分享的朋友,透過此連結購買成功,就會永久成為推薦用戶,該用戶也可以獲得33.33%的手續費回饋
-![](https://github.com/IOElinkio/dApp-Quick-Start-Guide/blob/master/shareVip-zh_TW.jpg)
+![](https://github.com/IOElinkio/dApp-Quick-Start-Guide/blob/master/img-zh_TW/shareVip-zh_TW.jpg)
 
 # 推薦連結分享給朋友
 1. 只要是透過推薦連結購買IOE可獲得33.33%的手續費折購,推薦方也可以獲得33.33%推薦獎金,並且也可以成為VIP
 2. 將推薦連結用瀏覽器打開,並確定連結有推薦碼
-![](https://github.com/IOElinkio/dApp-Quick-Start-Guide/blob/master/shareLink-zh_TW.jpg)
+![](https://github.com/IOElinkio/dApp-Quick-Start-Guide/blob/master/img-zh_TW/shareLink-zh_TW.jpg)
 3. 確定後去[購買IOE](https://github.com/IOElinkio/dApp-Quick-Start-Guide/wiki/QuickStartGuide-zh_TW#%E8%B3%BC%E8%B2%B7ioe)
 就可以成為有推薦優惠的用戶
 
 # 提領推薦獎金
 有關VIP回饋,或是你的推薦用戶的回饋獎金都回存在推獎獎金裡,如要提領請如下圖的步驟操作
-![](https://github.com/IOElinkio/dApp-Quick-Start-Guide/blob/master/withdrawal-zh_TW.jpg?raw=true)
+![](https://github.com/IOElinkio/dApp-Quick-Start-Guide/blob/master/img-zh_TW/withdrawal-zh_TW.jpg?raw=true)
 
 # 金流分佈和手續費
 ## 購買IOE
