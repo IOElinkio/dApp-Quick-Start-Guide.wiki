@@ -45,7 +45,7 @@
 * 訪問[IOE交易網站](https://ioelink.net/?lang=zh-TW&page=trade&invite=&)領取利息如下圖所示。
 ![](https://github.com/IOElinkio/dApp-Quick-Start-Guide/blob/master/interest-zh_TW.jpg?raw=true)
 
-# 加入VIP,並享有推獎獎金
+# 加入VIP並享有推獎獎金
 加入IOE的VIP系統可以有以下優惠
 * 購買/販賣享有手續費 33.33%的折扣
 * 之後可以推薦用戶加入，本身可以獲得推薦的用戶手續費的33.33%當紅利獎金
@@ -59,7 +59,7 @@
 ![](https://github.com/IOElinkio/dApp-Quick-Start-Guide/blob/master/shareVip-zh_TW.jpg)
 
 # 推薦連結分享給朋友
-1. 只要是透過推薦連結購買IOE可獲得33.33%的手續費折購,推薦方也可以獲得33.33%推薦獎金
+1. 只要是透過推薦連結購買IOE可獲得33.33%的手續費折購,推薦方也可以獲得33.33%推薦獎金,並且也可以成為VIP
 2. 將推薦連結用瀏覽器打開,並確定連結有推薦碼
 ![](https://github.com/IOElinkio/dApp-Quick-Start-Guide/blob/master/shareLink-zh_TW.jpg)
 3. 確定後去[購買IOE](https://github.com/IOElinkio/dApp-Quick-Start-Guide/wiki/QuickStartGuide-zh_TW#%E8%B3%BC%E8%B2%B7ioe)
@@ -68,6 +68,19 @@
 # 提領推薦獎金
 有關VIP回饋,或是你的推薦用戶的回饋獎金都回存在推獎獎金裡,如要提領請如下圖的步驟操作
 ![](https://github.com/IOElinkio/dApp-Quick-Start-Guide/blob/master/withdrawal-zh_TW.jpg?raw=true)
+
+# 金流分佈和手續費
+## 購買IOE
+* 8%購買的ETH會到股份分紅,會給之前購賣的用戶,一購買的比例做分配
+* 3%外加的IOE會給我開發團隊,因為本團隊沒有私挖,所以開發費用都用這個做支持
+* 如果是VIP購買的8%可以抵免33.33%
+
+## 賣出IOE
+* 10%賣出的ETH會到股份分紅,會給之前購賣的用戶,一購買的比例做分配
+* 5%外加的IOE會給我開發團隊,因為本團隊沒有私挖,所以開發費用都用這個做支持
+* 如果是VIP賣出的10%可以抵免33.33%
+
+### TIP 為了平穩漲幅,所以如果有人在賣的話,持有者會有更多的股份分紅
 
 # 聯繫我們
 尋找翻譯？ 我們在這裡有幾個翻譯版本的指南 。 你可以在這裡找到我們的中文指南 ！
