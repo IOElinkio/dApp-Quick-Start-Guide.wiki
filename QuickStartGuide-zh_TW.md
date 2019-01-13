@@ -65,7 +65,9 @@
 3. 確定後去[購買IOE](https://github.com/IOElinkio/dApp-Quick-Start-Guide/wiki/QuickStartGuide-zh_TW#%E8%B3%BC%E8%B2%B7ioe)
 就可以成為有推薦優惠的用戶
 
-
+# 提領推薦獎金
+有關VIP回饋,或是你的推薦用戶的回饋獎金都回存在推獎獎金裡,如要提領請如下圖的步驟操作
+![](https://github.com/IOElinkio/dApp-Quick-Start-Guide/blob/master/withdrawal-zh_TW.jpg?raw=true)
 
 # 聯繫我們
 尋找翻譯？ 我們在這裡有幾個翻譯版本的指南 。 你可以在這裡找到我們的中文指南 ！
