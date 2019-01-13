@@ -45,6 +45,13 @@
 * 訪問[IOE交易網站](https://ioelink.net/?lang=zh-TW&page=trade&invite=&)領取利息如下圖所示。
 ![](https://github.com/IOElinkio/dApp-Quick-Start-Guide/blob/master/interest-zh_TW.jpg?raw=true)
 
+# 加入VIP,並享有推獎獎金
+加入IOE的VIP系統可以有以下優惠
+* 購買/販賣享有手續費 33.33%的折扣
+* 之後可以推薦用戶加入，本身可以獲得推薦的用戶手續費的33.33%當紅利獎金
+如何成為VIP的一員,可以到
+
+
 # 聯繫我們
 尋找翻譯？ 我們在這裡有幾個翻譯版本的指南 。 你可以在這裡找到我們的中文指南 ！
 
