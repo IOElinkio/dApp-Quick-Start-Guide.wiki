@@ -49,8 +49,16 @@
 加入IOE的VIP系統可以有以下優惠
 * 購買/販賣享有手續費 33.33%的折扣
 * 之後可以推薦用戶加入，本身可以獲得推薦的用戶手續費的33.33%當紅利獎金
-如何成為VIP的一員,可以到
+如何成為VIP的一員,請循下面步驟
+1. 到推薦的頁面如下圖所示 ,或直接點此[連結](http://localhost:3000/?page=trade&invite=&hashTag=goGainsReferrals)
+![](https://github.com/IOElinkio/dApp-Quick-Start-Guide/blob/master/goVip-zh_TW.jpg?raw=true)
+2.至少在錢包中準備 0.02 ETH
+3.取得自己的邀請碼,照下面圖示完成步驟
+![](https://github.com/IOElinkio/dApp-Quick-Start-Guide/blob/master/tobeVip-zh_TW.jpg)
+4.分享邀請連結給要分享的朋友,透過此連結購買成功,就會永久成為推薦用戶,該用戶也可以獲得33.33%的手續費回饋
+![](https://github.com/IOElinkio/dApp-Quick-Start-Guide/blob/master/shareVip-zh_TW.jpg)
 
+# 獲得推薦連結
 
 # 聯繫我們
 尋找翻譯？ 我們在這裡有幾個翻譯版本的指南 。 你可以在這裡找到我們的中文指南 ！
