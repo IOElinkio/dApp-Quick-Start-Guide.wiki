@@ -18,8 +18,8 @@
 
 # 進入交易網站
 有以下兩種方法:
-*可以點這個連結做合約交易 : [合約交易連結](https://ioelink.net/?lang=zh-TW&page=trade&invite=&)
-*也可以從首頁 [https://ioelink.net/](https://ioelink.net/)之後點擊"交易",如下圖所示
+* 可以點這個連結做合約交易 : [合約交易連結](https://ioelink.net/?lang=zh-TW&page=trade&invite=&)
+* 也可以從首頁 [https://ioelink.net/](https://ioelink.net/)之後點擊"交易",如下圖所示
 ![](https://github.com/IOElinkio/dApp-Quick-Start-Guide/blob/master/goTrading-zh_TW.jpg?raw=true)
 
 
