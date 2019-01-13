@@ -83,11 +83,13 @@
 ### TIP 為了平穩漲幅,所以如果有人在賣的話,持有者會有更多的股份分紅
 
 # 聯繫我們
-尋找翻譯？ 我們在這裡有幾個翻譯版本的指南 。 你可以在這裡找到我們的中文指南 ！
+尋找翻譯？ 我們在這裡有幾個翻譯版本的指南 。 你可以在這裡找到我們的其他語言的指南 [其他語系指南](https://github.com/IOElinkio/dApp-Quick-Start-Guide) ！
 
-對Team Just有反饋意見嗎？ 如果您有錯誤報告，網站反饋或應用創意，請通過此表單告知我們 ！
+有反饋意見嗎？ 如果您有錯誤報告，網站反饋或應用創意，請通過以下方式告訴我們 ！
 
 想要聯繫？ IOE團隊的[Discord](https://discord.gg/UjDt5mr)或發送電子郵件至[ioelinkio@ioelink.net](mailto:ioelinkio@ioelink.net)
+
+或是其他聯絡方式 : [其他聯絡方式](http://localhost:3000/?lang=zh-TW&page=trade&invite=&hashTag=goAbout)
 
 
 
