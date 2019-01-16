@@ -1,0 +1,99 @@
+# 中文快速指南
+
+
+這是[IOE](https://ioelink.net/?lang=zh-TW&page=trade&invite=&)合約購買快速入門指南
+
+快速跳轉到以下部分：
+
+* [進入交易網站](https://github.com/IOElinkio/dApp-Quick-Start-Guide/wiki/QuickStartGuide-zh_TW#%E9%80%B2%E5%85%A5%E4%BA%A4%E6%98%93%E7%B6%B2%E7%AB%99)
+* [準備工具](https://github.com/IOElinkio/dApp-Quick-Start-Guide/wiki/QuickStartGuide-zh_TW#%E6%BA%96%E5%82%99%E5%B7%A5%E5%85%B7)
+* [購買IOE](https://github.com/IOElinkio/dApp-Quick-Start-Guide/wiki/QuickStartGuide-zh_TW#%E8%B3%BC%E8%B2%B7ioe)
+* [販賣IOE](https://github.com/IOElinkio/dApp-Quick-Start-Guide/wiki/QuickStartGuide-zh_TW#%E8%B2%A9%E8%B3%A3ioe)
+* [領取利息](https://github.com/IOElinkio/dApp-Quick-Start-Guide/wiki/QuickStartGuide-zh_TW#%E9%A0%98%E5%8F%96%E5%88%A9%E6%81%AF)
+* [加入VIP並享有推獎獎金](https://github.com/IOElinkio/dApp-Quick-Start-Guide/wiki/QuickStartGuide-zh_TW#%E5%8A%A0%E5%85%A5vip%E4%B8%A6%E4%BA%AB%E6%9C%89%E6%8E%A8%E7%8D%8E%E7%8D%8E%E9%87%91)
+* [推薦連結分享給朋友](https://github.com/IOElinkio/dApp-Quick-Start-Guide/wiki/QuickStartGuide-zh_TW#%E6%8E%A8%E8%96%A6%E9%80%A3%E7%B5%90%E5%88%86%E4%BA%AB%E7%B5%A6%E6%9C%8B%E5%8F%8B)
+* [聯繫我們](https://github.com/IOElinkio/dApp-Quick-Start-Guide/wiki/QuickStartGuide-zh_TW#%E8%81%AF%E7%B9%AB%E6%88%91%E5%80%91)
+
+
+***
+
+
+# 進入交易網站
+有以下兩種方法:
+* 可以點這個連結做合約交易 : [合約交易連結](https://ioelink.net/?lang=zh-TW&page=trade&invite=&)
+* 也可以從首頁 [https://ioelink.net/](https://ioelink.net/)之後點擊"交易",如下圖所示
+![](https://github.com/IOElinkio/dApp-Quick-Start-Guide/blob/master/img-zh_TW/goTrading-zh_TW.jpg?raw=true)
+
+
+# 準備工具
+您可以通過訪問[IOE網站](https://ioelink.net/?lang=zh-TW&page=trade&invite=&)隨時開始交易。 為了操作，你只需要以下工具：
+
+* 在您的電腦上安裝 [Metamask](https://metamask.io/)/ 或在手機上用 [TrustWallet ](https://trustwalletapp.com/) 來安裝乙太幣錢包。
+
+
+# 購買IOE
+* 請在乙太幣錢包中準備要用來購買IOE的ETH。
+* 訪問[IOE交易網站](https://ioelink.net/?lang=zh-TW&page=trade&invite=&)購買IOE代幣如下圖所示。
+![](https://github.com/IOElinkio/dApp-Quick-Start-Guide/blob/master/img-zh_TW/buy-zh_TW.jpg?raw=true)
+
+
+
+# 販賣IOE
+* 請先購買足夠的IOE。
+* 訪問[IOE交易網站](https://ioelink.net/?lang=zh-TW&page=trade&invite=&)販賣IOE代幣如下圖所示。
+![](https://github.com/IOElinkio/dApp-Quick-Start-Guide/blob/master/img-zh_TW/buy-zh_TW.jpg?raw=true)
+
+# 領取利息
+只要用戶持有IOE在乙太幣錢包中,每個禮拜都可以依股份獲得交易手續費的分紅
+* 請先購買足夠的IOE。
+* 訪問[IOE交易網站](https://ioelink.net/?lang=zh-TW&page=trade&invite=&)領取利息如下圖所示。
+![](https://github.com/IOElinkio/dApp-Quick-Start-Guide/blob/master/img-zh_TW/interest-zh_TW.jpg?raw=true)
+
+# 加入VIP並享有推獎獎金
+加入IOE的VIP系統可以有以下優惠
+* 購買/販賣享有手續費 33.33%的折扣
+* 之後可以推薦用戶加入，本身可以獲得推薦的用戶手續費的33.33%當紅利獎金
+如何成為VIP的一員,請循下面步驟
+1. 到推薦的頁面如下圖所示 ,或直接點此[連結](http://localhost:3000/?page=trade&invite=&hashTag=goGainsReferrals)
+![](https://github.com/IOElinkio/dApp-Quick-Start-Guide/blob/master/img-zh_TW/goVip-zh_TW.jpg?raw=true)
+2. 至少在錢包中準備 0.02 ETH
+3. 取得自己的邀請碼,照下面圖示完成步驟
+![](https://github.com/IOElinkio/dApp-Quick-Start-Guide/blob/master/img-zh_TW/tobeVip-zh_TW.jpg)
+4. 分享邀請連結給要分享的朋友,透過此連結購買成功,就會永久成為推薦用戶,該用戶也可以獲得33.33%的手續費回饋
+![](https://github.com/IOElinkio/dApp-Quick-Start-Guide/blob/master/img-zh_TW/shareVip-zh_TW.jpg)
+
+# 推薦連結分享給朋友
+1. 只要是透過推薦連結購買IOE可獲得33.33%的手續費折購,推薦方也可以獲得33.33%推薦獎金,並且也可以成為VIP
+2. 將推薦連結用瀏覽器打開,並確定連結有推薦碼
+![](https://github.com/IOElinkio/dApp-Quick-Start-Guide/blob/master/img-zh_TW/shareLink-zh_TW.jpg)
+3. 確定後去[購買IOE](https://github.com/IOElinkio/dApp-Quick-Start-Guide/wiki/QuickStartGuide-zh_TW#%E8%B3%BC%E8%B2%B7ioe)
+就可以成為有推薦優惠的用戶
+
+# 提領推薦獎金
+有關VIP回饋,或是你的推薦用戶的回饋獎金都回存在推獎獎金裡,如要提領請如下圖的步驟操作
+![](https://github.com/IOElinkio/dApp-Quick-Start-Guide/blob/master/img-zh_TW/withdrawal-zh_TW.jpg?raw=true)
+
+# 金流分佈和手續費
+## 購買IOE
+* 8%購買的ETH會到股份分紅,會給之前購賣的用戶,一購買的比例做分配
+* 3%外加的IOE會給我開發團隊,因為本團隊沒有私挖,所以開發費用都用這個做支持
+* 如果是VIP購買的8%可以抵免33.33%
+
+## 賣出IOE
+* 10%賣出的ETH會到股份分紅,會給之前購賣的用戶,一購買的比例做分配
+* 5%外加的IOE會給我開發團隊,因為本團隊沒有私挖,所以開發費用都用這個做支持
+* 如果是VIP賣出的10%可以抵免33.33%
+
+### TIP 為了平穩漲幅,所以如果有人在賣的話,持有者會有更多的股份分紅
+
+# 聯繫我們
+尋找翻譯？ 我們在這裡有幾個翻譯版本的指南 。 你可以在這裡找到我們的其他語言的指南 [其他語系指南](https://github.com/IOElinkio/dApp-Quick-Start-Guide) ！
+
+有反饋意見嗎？ 如果您有錯誤報告，網站反饋或應用創意，請通過以下方式告訴我們 ！
+
+想要聯繫？ IOE團隊的[Discord](https://discord.gg/UjDt5mr)或發送電子郵件至[ioelinkio@ioelink.net](mailto:ioelinkio@ioelink.net)
+
+或是其他聯絡方式 : [其他聯絡方式](http://ioelink.net/?lang=zh-TW&page=trade&invite=&hashTag=goAbout)
+
+
+
