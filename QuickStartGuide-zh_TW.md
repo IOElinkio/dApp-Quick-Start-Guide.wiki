@@ -1,5 +1,5 @@
 # 中文快速指南
-
+``
 
 這是[IOE](https://ioelink.net/?lang=zh-TW&page=trade&invite=&)合約購買快速入門指南
 
