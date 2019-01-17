@@ -3,6 +3,7 @@
 
 這是[IOE](https://ioelink.net/?lang=zh-TW&page=trade&invite=&)合約購買快速入門指南
 
+Here are the contents of IOE Quick Star Guide
 快速跳轉到以下部分：
 
 * [進入交易網站](https://github.com/IOElinkio/dApp-Quick-Start-Guide/wiki/QuickStartGuide-zh_TW#%E9%80%B2%E5%85%A5%E4%BA%A4%E6%98%93%E7%B6%B2%E7%AB%99)
