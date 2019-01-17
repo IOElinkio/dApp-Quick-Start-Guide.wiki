@@ -6,7 +6,7 @@
 Here are the contents of IOE Quick Star Guide
 
 快速跳轉到以下部分：
-LET'S START:
+LET'S GET STARTED:
 
 * [進入交易網站](https://github.com/IOElinkio/dApp-Quick-Start-Guide/wiki/QuickStartGuide-zh_TW#%E9%80%B2%E5%85%A5%E4%BA%A4%E6%98%93%E7%B6%B2%E7%AB%99)
 
@@ -37,28 +37,40 @@ Contact US
 ***
 
 
-# 進入交易網站
-有以下兩種方法:
+# 進入交易網站 Enter to Trade Market
+
+有以下兩種方法: Here are two options:
+
 * 可以點這個連結做合約交易 : [合約交易連結](https://ioelink.net/?lang=zh-TW&page=trade&invite=&)
+
+Click HERE n Start to Purchase: [Trading Contract](https://ioelink.net/?lang=zh-TW&page=trade&invite=&)
+
 * 也可以從首頁 [https://ioelink.net/](https://ioelink.net/)之後點擊"交易",如下圖所示
 ![](https://github.com/IOElinkio/dApp-Quick-Start-Guide/blob/master/img-zh_TW/goTrading-zh_TW.jpg?raw=true)
 
-
-# 準備工具
+Click from the MAIN page: [https://ioelink.net/](https://ioelink.net/) and click "Trade", as down below:
+![](https://github.com/IOElinkio/dApp-Quick-Start-Guide/blob/master/img-zh_TW/goTrading-zh_TW.jpg?raw=true)
+ 
+# 準備工具 Preparation tools in IOE
 您可以通過訪問[IOE網站](https://ioelink.net/?lang=zh-TW&page=trade&invite=&)隨時開始交易。 為了操作，你只需要以下工具：
-
+You can visit [IOE Website](https://ioelink.net/?lang=zh-TW&page=trade&invite=&) Start to purchase. For further steps, you need: 
 * 在您的電腦上安裝 [Metamask](https://metamask.io/)/ 或在手機上用 [TrustWallet ](https://trustwalletapp.com/) 來安裝乙太幣錢包。
 
+Download the [Metamask](https://metamask.io/)/ and save in your PC or Download the [TrustWallet ](https://trustwalletapp.com/) n save in any Mobile devises. To install the ETH system. 
 
-# 購買IOE
-* 請在乙太幣錢包中準備要用來購買IOE的ETH。
+# 購買IOE  Purchase IOE Coins via ETH
+
+* 請在乙太幣錢包中準備要用來購買IOE的ETH。Purchase IOE Coins via the ETH. 
+
 * 訪問[IOE交易網站](https://ioelink.net/?lang=zh-TW&page=trade&invite=&)購買IOE代幣如下圖所示。
 ![](https://github.com/IOElinkio/dApp-Quick-Start-Guide/blob/master/img-zh_TW/buy-zh_TW.jpg?raw=true)
 
+Visit [IOE Website](https://ioelink.net/?lang=zh-TW&page=trade&invite=&) and Purchase IOE Coins as down below:
+![](https://github.com/IOElinkio/dApp-Quick-Start-Guide/blob/master/img-zh_TW/buy-zh_TW.jpg?raw=true)
 
+# 販賣IOE  Buy the IOE Coins
 
-# 販賣IOE
-* 請先購買足夠的IOE。
+* 請先購買足夠的IOE。 
 * 訪問[IOE交易網站](https://ioelink.net/?lang=zh-TW&page=trade&invite=&)販賣IOE代幣如下圖所示。
 ![](https://github.com/IOElinkio/dApp-Quick-Start-Guide/blob/master/img-zh_TW/buy-zh_TW.jpg?raw=true)
 
