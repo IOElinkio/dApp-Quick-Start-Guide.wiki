@@ -22,7 +22,7 @@ Purchase IOE Coins via ETH
 Buy the IOE Coins
 * [領取利息](https://github.com/IOElinkio/dApp-Quick-Start-Guide/wiki/QuickStartGuide-zh_TW#%E9%A0%98%E5%8F%96%E5%88%A9%E6%81%AF)
 
-Interest Rates
+Earn Interest 
 * [加入VIP並享有推獎獎金](https://github.com/IOElinkio/dApp-Quick-Start-Guide/wiki/QuickStartGuide-zh_TW#%E5%8A%A0%E5%85%A5vip%E4%B8%A6%E4%BA%AB%E6%9C%89%E6%8E%A8%E7%8D%8E%E7%8D%8E%E9%87%91)
 
 Join the IOE VIP Club and Earn Bonus!  
