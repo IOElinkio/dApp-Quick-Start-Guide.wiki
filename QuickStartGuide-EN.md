@@ -8,9 +8,9 @@ Here are the contents of IOE Quick Star Guide
 快速跳轉到以下部分：
 LET'S GET STARTED:
 
-* [進入交易網站](https://github.com/IOElinkio/dApp-Quick-Start-Guide/wiki/QuickStartGuide-zh_TW#%E9%80%B2%E5%85%A5%E4%BA%A4%E6%98%93%E7%B6%B2%E7%AB%99)
+* [Enter to Trade Market](https://github.com/IOElinkio/dApp-Quick-Start-Guide/wiki/QuickStartGuide-zh_TW#%E9%80%B2%E5%85%A5%E4%BA%A4%E6%98%93%E7%B6%B2%E7%AB%99)
 
-Enter to Trade Market
+
 * [準備工具](https://github.com/IOElinkio/dApp-Quick-Start-Guide/wiki/QuickStartGuide-zh_TW#%E6%BA%96%E5%82%99%E5%B7%A5%E5%85%B7)
 
 Preparation tools in IOE
