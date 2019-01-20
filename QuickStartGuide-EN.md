@@ -83,20 +83,30 @@ Visit [IOE Website](https://ioelink.net/?lang=zh-TW&page=trade&invite=&)Buy the 
 * 訪問[IOE交易網站](https://ioelink.net/?lang=zh-TW&page=trade&invite=&)領取利息如下圖所示。
 ![](https://github.com/IOElinkio/dApp-Quick-Start-Guide/blob/master/img-zh_TW/interest-zh_TW.jpg?raw=true)
 
-# 加入VIP並享有推獎獎金
-加入IOE的VIP系統可以有以下優惠
-* 購買/販賣享有手續費 33.33%的折扣
-* 之後可以推薦用戶加入，本身可以獲得推薦的用戶手續費的33.33%當紅利獎金
-如何成為VIP的一員,請循下面步驟
-1. 到推薦的頁面如下圖所示 ,或直接點此[連結](http://localhost:3000/?page=trade&invite=&hashTag=goGainsReferrals)
+# 加入VIP並享有推獎獎金 Join the IOE VIP Club and Earn Bonus!
+加入IOE的VIP系統可以有以下優惠 Get more benefits of Join IOE VIP Club  
+* 購買/販賣享有手續費 33.33%的折扣  Buy/Sell could get 33.33% off for the transaction fee. 
+* 之後可以推薦用戶加入，本身可以獲得推薦的用戶手續費的33.33%當紅利獎金 
+Invite more friends to join the Club! If one member joins the club successfully, he/she can earn the rewards by new member's 33.33% off for the transaction fee.  
+
+如何成為VIP的一員,請循下面步驟 How to become an IOE VIP Member, follow the steps as down below:
+
+1. 到推薦的頁面如下圖所示,或直接點此[連結](http://localhost:3000/?page=trade&invite=&hashTag=goGainsReferrals)
 ![](https://github.com/IOElinkio/dApp-Quick-Start-Guide/blob/master/img-zh_TW/goVip-zh_TW.jpg?raw=true)
+Invite by sharing a link as down below, or click [Invite Friends] (http://localhost:3000/?page=trade&invite=&hashTag=goGainsReferrals)
+![](https://github.com/IOElinkio/dApp-Quick-Start-Guide/blob/master/img-zh_TW/goVip-zh_TW.jpg?raw=true)
+
+
 2. 至少在錢包中準備 0.02 ETH
-3. 取得自己的邀請碼,照下面圖示完成步驟
+At least 0.02 ETH in the saving account
+
+3. 取得自己的邀請碼,照下面圖示完成步驟 
+Get the 
 ![](https://github.com/IOElinkio/dApp-Quick-Start-Guide/blob/master/img-zh_TW/tobeVip-zh_TW.jpg)
 4. 分享邀請連結給要分享的朋友,透過此連結購買成功,就會永久成為推薦用戶,該用戶也可以獲得33.33%的手續費回饋
 ![](https://github.com/IOElinkio/dApp-Quick-Start-Guide/blob/master/img-zh_TW/shareVip-zh_TW.jpg)
 
-# 推薦連結分享給朋友
+# 推薦連結分享給朋友 Share the LINK with Friends
 1. 只要是透過推薦連結購買IOE可獲得33.33%的手續費折購,推薦方也可以獲得33.33%推薦獎金,並且也可以成為VIP
 2. 將推薦連結用瀏覽器打開,並確定連結有推薦碼
 ![](https://github.com/IOElinkio/dApp-Quick-Start-Guide/blob/master/img-zh_TW/shareLink-zh_TW.jpg)
@@ -120,7 +130,8 @@ Visit [IOE Website](https://ioelink.net/?lang=zh-TW&page=trade&invite=&)Buy the 
 
 ### TIP 為了平穩漲幅,所以如果有人在賣的話,持有者會有更多的股份分紅
 
-# 聯繫我們
+# 聯繫我們  Contact US
+
 尋找翻譯？ 我們在這裡有幾個翻譯版本的指南 。 你可以在這裡找到我們的其他語言的指南 [其他語系指南](https://github.com/IOElinkio/dApp-Quick-Start-Guide) ！
 
 有反饋意見嗎？ 如果您有錯誤報告，網站反饋或應用創意，請通過以下方式告訴我們 ！
