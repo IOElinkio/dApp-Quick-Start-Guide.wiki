@@ -78,7 +78,7 @@ Visit [IOE Website](https://ioelink.net/?lang=zh-TW&page=trade&invite=&)Buy the 
 
 
 # 領取利息 Earn Interest
-只要用戶持有IOE在乙太幣錢包中,每個禮拜都可以依股份獲得交易手續費的分紅
+只要用戶持有IOE在乙太幣錢包中,每個禮拜都可以依股份獲得交易手續費的分紅 
 * 請先購買足夠的IOE。
 * 訪問[IOE交易網站](https://ioelink.net/?lang=zh-TW&page=trade&invite=&)領取利息如下圖所示。
 ![](https://github.com/IOElinkio/dApp-Quick-Start-Guide/blob/master/img-zh_TW/interest-zh_TW.jpg?raw=true)
