@@ -70,11 +70,14 @@ Visit [IOE Website](https://ioelink.net/?lang=zh-TW&page=trade&invite=&) and Pur
 
 # 販賣IOE  Buy the IOE Coins
 
-* 請先購買足夠的IOE。 
+* 請先購買足夠的IOE。Please purchase enough IOE. 
 * 訪問[IOE交易網站](https://ioelink.net/?lang=zh-TW&page=trade&invite=&)販賣IOE代幣如下圖所示。
 ![](https://github.com/IOElinkio/dApp-Quick-Start-Guide/blob/master/img-zh_TW/buy-zh_TW.jpg?raw=true)
+Visit [IOE Website](https://ioelink.net/?lang=zh-TW&page=trade&invite=&)Buy the IOE coins as downbelow:
+![](https://github.com/IOElinkio/dApp-Quick-Start-Guide/blob/master/img-zh_TW/buy-zh_TW.jpg?raw=true)
 
-# 領取利息
+
+# 領取利息 Earn Interest
 只要用戶持有IOE在乙太幣錢包中,每個禮拜都可以依股份獲得交易手續費的分紅
 * 請先購買足夠的IOE。
 * 訪問[IOE交易網站](https://ioelink.net/?lang=zh-TW&page=trade&invite=&)領取利息如下圖所示。
