@@ -89,9 +89,9 @@ Visit [IOE Website](https://ioelink.net/?lang=zh-TW&page=trade&invite=&) How to 
 
 # 加入VIP並享有推獎獎金 Join the IOE VIP Club and Earn Bonus!
 加入IOE的VIP系統可以有以下優惠 Get more benefits of Join IOE VIP Club  
-* 購買/販賣享有手續費 33.33%的折扣  Buy/Sell could get 33.33% off from the transaction fee. 
+* 購買/販賣享有手續費 33.33%的折扣  Buy/Sell could get 33.33% profit sharing from the transaction fee. 
 * 之後可以推薦用戶加入，本身可以獲得推薦的用戶手續費的33.33%當紅利獎金 
-Invite more friends to join the Club! If one member joins the club successfully, he/she can earn the rewards by new member's 33.33% off for the transaction fee.  
+Invite more friends to join the Club! If one member joins the club successfully, he/she can earn the rewards by new member's 33.33% profit sharing from the transaction fee.  
 
 如何成為VIP的一員,請循下面步驟 How to become an IOE VIP Member, follow the steps as down below:
 
@@ -108,43 +108,48 @@ At least 0.02 ETH in the saving account
 Get the invitation source code, and follow by the link as down below
 ![](https://github.com/IOElinkio/dApp-Quick-Start-Guide/blob/master/img-zh_TW/tobeVip-zh_TW.jpg)
 4. 分享邀請連結給要分享的朋友,透過此連結購買成功,就會永久成為推薦用戶,該用戶也可以獲得33.33%的手續費回饋
-Share the link with friends. If purchase successfully via the invitation source code/link, he/she becomes the IOE VIP permanent members. Moreover, he/she could earn 33.33% off from the transaction fee as a reward.  
+Share the link with friends. If purchase successfully via the invitation source code/link, he/she becomes the IOE VIP permanent members. Moreover, he/she could earn 33.33% profit sharing from the transaction fee as a reward.  
 ![](https://github.com/IOElinkio/dApp-Quick-Start-Guide/blob/master/img-zh_TW/shareVip-zh_TW.jpg)
 
 # 推薦連結分享給朋友 Share the LINK with Friends
 1. 只要是透過推薦連結購買IOE可獲得33.33%的手續費折購,推薦方也可以獲得33.33%推薦獎金,並且也可以成為VIP
-Purchase from IOE LINK could earn 33.33% off from the transaction fee as a reward. Moreover, the person (recommend a friend to join the IOE Club) also can be the IOE member.  
+Purchase from IOE LINK could earn 33.33% profit sharing from the transaction fee as a reward. Moreover, the person (recommend a friend to join the IOE Club) also can be the IOE member.  
 2. 將推薦連結用瀏覽器打開,並確定連結有推薦碼
+Once turned on the IOE Website, and make sure to get the "Invitation Source Code" correctly 
 ![](https://github.com/IOElinkio/dApp-Quick-Start-Guide/blob/master/img-zh_TW/shareLink-zh_TW.jpg)
-3. 確定後去[購買IOE](https://github.com/IOElinkio/dApp-Quick-Start-Guide/wiki/QuickStartGuide-zh_TW#%E8%B3%BC%E8%B2%B7ioe)
-就可以成為有推薦優惠的用戶
-
-# 提領推薦獎金
+3. 確定後去[購買IOE](https://github.com/IOElinkio/dApp-Quick-Start-Guide/wiki/QuickStartGuide-zh_TW#%E8%B3%BC%E8%B2%B7ioe) Once confirmed the source code then go to [Purchase IOE Website](https://github.com/IOElinkio/dApp-Quick-Start-Guide/wiki/QuickStartGuide-zh_TW#%E8%B3%BC%E8%B2%B7ioe)
+就可以成為有推薦優惠的用戶 
+Become an IOE VIP Member
+# 提領推薦獎金 Withdraw the reward
 有關VIP回饋,或是你的推薦用戶的回饋獎金都回存在推獎獎金裡,如要提領請如下圖的步驟操作
+Refer how to get the VIP rewards, or where to check the bonus when you refer a friend to join the IOE Club, please follow by the steps as down below:
 ![](https://github.com/IOElinkio/dApp-Quick-Start-Guide/blob/master/img-zh_TW/withdrawal-zh_TW.jpg?raw=true)
+# 金流分佈和手續費 Cash flows and transaction fees
+## 購買 IOE Purchase IOE Coins
+* 8%購買的ETH會到股份分紅,會給之前購賣的用戶,一購買的比例做分配 Purchase 8% ETH can get profit sharing to the previous purchaser. The profit sharing will depend on how much you purchase. 
+* 3%外加的IOE會給我開發團隊,因為本團隊沒有私挖,所以開發費用都用這個做支持 Extra 3% always going to be investing to IOE developer team for supporting and developing. 
+* 如果是VIP購買的8%可以抵免33.33% If it's an IOE VIP purchased, he/she could get 33.33% of transaction fees for free. 
 
-# 金流分佈和手續費
-## 購買IOE
-* 8%購買的ETH會到股份分紅,會給之前購賣的用戶,一購買的比例做分配
-* 3%外加的IOE會給我開發團隊,因為本團隊沒有私挖,所以開發費用都用這個做支持
-* 如果是VIP購買的8%可以抵免33.33%
-
-## 賣出IOE
-* 10%賣出的ETH會到股份分紅,會給之前購賣的用戶,一購買的比例做分配
-* 5%外加的IOE會給我開發團隊,因為本團隊沒有私挖,所以開發費用都用這個做支持
-* 如果是VIP賣出的10%可以抵免33.33%
+## 賣出IOE Sell the IOE Coins
+* 10%賣出的ETH會到股份分紅,會給之前購賣的用戶,一購買的比例做分配 Sell 10% ETH can get profit sharing to the previous purchaser. The profit sharing will depend on how much you purchase. 
+* 5%外加的IOE會給我開發團隊,因為本團隊沒有私挖,所以開發費用都用這個做支持 Extra 5% always going to be investing to IOE developer team for supporting and developing. 
+* 如果是VIP賣出的10%可以抵免33.33% If it's sold by an IOE VIP, he/she could get 33.33% of transaction fees for free. 
 
 ### TIP 為了平穩漲幅,所以如果有人在賣的話,持有者會有更多的股份分紅
-
+Remaining at a moderate and stable rate, TIP would love to get more traders, the purchaser will earn more profit sharing.  
 # 聯繫我們  Contact US
 
-尋找翻譯？ 我們在這裡有幾個翻譯版本的指南 。 你可以在這裡找到我們的其他語言的指南 [其他語系指南](https://github.com/IOElinkio/dApp-Quick-Start-Guide) ！
+尋找翻譯？ 我們在這裡有幾個翻譯版本的指南 。 你可以在這裡找到我們的其他語言的指南 [其他語系指南]
+Find other languages? We got more Guideline translates. Please check from: 
+(https://github.com/IOElinkio/dApp-Quick-Start-Guide) ！
 
 有反饋意見嗎？ 如果您有錯誤報告，網站反饋或應用創意，請通過以下方式告訴我們 ！
+Tell us what you think. If something unclear, or abuse the information, feel free to contact us!
 
-想要聯繫？ IOE團隊的[Discord](https://discord.gg/UjDt5mr)或發送電子郵件至[ioelinkio@ioelink.net](mailto:ioelinkio@ioelink.net)
-
-或是其他聯絡方式 : [其他聯絡方式](http://ioelink.net/?lang=zh-TW&page=trade&invite=&hashTag=goAbout)
+想要聯繫？Contact US? 
+IOE團隊的[Discord](https://discord.gg/UjDt5mr)或發送電子郵件至[ioelinkio@ioelink.net](mailto:ioelinkio@ioelink.net)
+IOE TEAM [Discord](https://discord.gg/UjDt5mr) OR Email to [ioelinkio@ioelink.net](mailto:ioelinkio@ioelink.net)
+[Other contacts](http://ioelink.net/?lang=zh-TW&page=trade&invite=&hashTag=goAbout)
 
 
 
