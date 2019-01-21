@@ -43,7 +43,7 @@ Contact US
 
 * 可以點這個連結做合約交易 : [合約交易連結](https://ioelink.net/?lang=zh-TW&page=trade&invite=&)
 
-Click HERE n Start to Purchase: [Trading Contract](https://ioelink.net/?lang=zh-TW&page=trade&invite=&)
+Click HERE n Start to Purchase: [Trading Market](https://ioelink.net/?lang=zh-TW&page=trade&invite=&)
 
 * 也可以從首頁 [https://ioelink.net/](https://ioelink.net/)之後點擊"交易",如下圖所示
 ![](https://github.com/IOElinkio/dApp-Quick-Start-Guide/blob/master/img-zh_TW/goTrading-zh_TW.jpg?raw=true)
@@ -73,19 +73,23 @@ Visit [IOE Website](https://ioelink.net/?lang=zh-TW&page=trade&invite=&) and Pur
 * 請先購買足夠的IOE。Please purchase enough IOE. 
 * 訪問[IOE交易網站](https://ioelink.net/?lang=zh-TW&page=trade&invite=&)販賣IOE代幣如下圖所示。
 ![](https://github.com/IOElinkio/dApp-Quick-Start-Guide/blob/master/img-zh_TW/buy-zh_TW.jpg?raw=true)
-Visit [IOE Website](https://ioelink.net/?lang=zh-TW&page=trade&invite=&)Buy the IOE coins as downbelow:
+Visit [IOE Website](https://ioelink.net/?lang=zh-TW&page=trade&invite=&)Buy the IOE coins as down below:
 ![](https://github.com/IOElinkio/dApp-Quick-Start-Guide/blob/master/img-zh_TW/buy-zh_TW.jpg?raw=true)
 
 
 # 領取利息 Earn Interest
 只要用戶持有IOE在乙太幣錢包中,每個禮拜都可以依股份獲得交易手續費的分紅 
+Needs to purchase IOE coins in ETH Wallet. Every user could get some monthly interests from the transaction fee.
 * 請先購買足夠的IOE。
+Please purchase enough IOE coins.
+
 * 訪問[IOE交易網站](https://ioelink.net/?lang=zh-TW&page=trade&invite=&)領取利息如下圖所示。
 ![](https://github.com/IOElinkio/dApp-Quick-Start-Guide/blob/master/img-zh_TW/interest-zh_TW.jpg?raw=true)
+Visit [IOE Website](https://ioelink.net/?lang=zh-TW&page=trade&invite=&) How to earn the interest? Follow the steps as down below:![](https://github.com/IOElinkio/dApp-Quick-Start-Guide/blob/master/img-zh_TW/interest-zh_TW.jpg?raw=true)
 
 # 加入VIP並享有推獎獎金 Join the IOE VIP Club and Earn Bonus!
 加入IOE的VIP系統可以有以下優惠 Get more benefits of Join IOE VIP Club  
-* 購買/販賣享有手續費 33.33%的折扣  Buy/Sell could get 33.33% off for the transaction fee. 
+* 購買/販賣享有手續費 33.33%的折扣  Buy/Sell could get 33.33% off from the transaction fee. 
 * 之後可以推薦用戶加入，本身可以獲得推薦的用戶手續費的33.33%當紅利獎金 
 Invite more friends to join the Club! If one member joins the club successfully, he/she can earn the rewards by new member's 33.33% off for the transaction fee.  
 
@@ -101,13 +105,15 @@ Invite by sharing a link as down below, or click [Invite Friends] (http://localh
 At least 0.02 ETH in the saving account
 
 3. 取得自己的邀請碼,照下面圖示完成步驟 
-Get the 
+Get the invitation source code, and follow by the link as down below
 ![](https://github.com/IOElinkio/dApp-Quick-Start-Guide/blob/master/img-zh_TW/tobeVip-zh_TW.jpg)
 4. 分享邀請連結給要分享的朋友,透過此連結購買成功,就會永久成為推薦用戶,該用戶也可以獲得33.33%的手續費回饋
+Share the link with friends. If purchase successfully via the invitation source code/link, he/she becomes the IOE VIP permanent members. Moreover, he/she could earn 33.33% off from the transaction fee as a reward.  
 ![](https://github.com/IOElinkio/dApp-Quick-Start-Guide/blob/master/img-zh_TW/shareVip-zh_TW.jpg)
 
 # 推薦連結分享給朋友 Share the LINK with Friends
 1. 只要是透過推薦連結購買IOE可獲得33.33%的手續費折購,推薦方也可以獲得33.33%推薦獎金,並且也可以成為VIP
+Purchase from IOE LINK could earn 33.33% off from the transaction fee as a reward. Moreover, the person (recommend a friend to join the IOE Club) also can be the IOE member.  
 2. 將推薦連結用瀏覽器打開,並確定連結有推薦碼
 ![](https://github.com/IOElinkio/dApp-Quick-Start-Guide/blob/master/img-zh_TW/shareLink-zh_TW.jpg)
 3. 確定後去[購買IOE](https://github.com/IOElinkio/dApp-Quick-Start-Guide/wiki/QuickStartGuide-zh_TW#%E8%B3%BC%E8%B2%B7ioe)
