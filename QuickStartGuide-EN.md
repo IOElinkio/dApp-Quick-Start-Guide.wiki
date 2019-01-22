@@ -1,9 +1,8 @@
 # 中文快速指南
 
 
-這是[IOE](https://ioelink.net/?lang=zh-TW&page=trade&invite=&)合約購買快速入門指南
 
-Here are the contents of IOE Quick Star Guide
+Here are the contents of [IOE](https://ioelink.net/?lang=zh-TW&page=trade&invite=&) Quick Star Guide
 
 快速跳轉到以下部分：
 LET'S GET STARTED:
