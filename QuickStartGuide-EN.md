@@ -1,4 +1,4 @@
-# 中文快速指南
+# Quick Start Guide
 
 
 
@@ -36,22 +36,16 @@ LET'S GET STARTED:
 ***
 
 
-# 進入交易網站 Enter to Trade Market
+#  Enter to Trade Market
 
-有以下兩種方法: Here are two options:
+ Here are two options:
 
-* 可以點這個連結做合約交易 : [合約交易連結](https://ioelink.net/?lang=zh-TW&page=trade&invite=&)
+* Click HERE n Start to Purchase: [Trading Market](https://ioelink.net/?page=trade&invite=&)
 
-Click HERE n Start to Purchase: [Trading Market](https://ioelink.net/?lang=zh-TW&page=trade&invite=&)
-
-* 也可以從首頁 [https://ioelink.net/](https://ioelink.net/)之後點擊"交易",如下圖所示
-![](https://github.com/IOElinkio/dApp-Quick-Start-Guide/blob/master/img-zh_TW/goTrading-zh_TW.jpg?raw=true)
-
-Click from the MAIN page: [https://ioelink.net/](https://ioelink.net/) and click "Trade", as down below:
+* Click from the MAIN page: [https://ioelink.net/](https://ioelink.net/) and click "Trade", as down below:
 ![](https://github.com/IOElinkio/dApp-Quick-Start-Guide/blob/master/img-zh_TW/goTrading-zh_TW.jpg?raw=true)
  
-# 準備工具 Preparation tools in IOE
-您可以通過訪問[IOE網站](https://ioelink.net/?lang=zh-TW&page=trade&invite=&)隨時開始交易。 為了操作，你只需要以下工具：
+# Preparation tools in IOE
 You can visit [IOE Website](https://ioelink.net/?lang=zh-TW&page=trade&invite=&) Start to purchase. For further steps, you need: 
 * 在您的電腦上安裝 [Metamask](https://metamask.io/)/ 或在手機上用 [TrustWallet ](https://trustwalletapp.com/) 來安裝乙太幣錢包。
 
