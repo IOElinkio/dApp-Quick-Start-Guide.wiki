@@ -47,11 +47,9 @@ LET'S GET STARTED:
  
 # Preparation tools in IOE
 You can visit [IOE Website](https://ioelink.net/?lang=zh-TW&page=trade&invite=&) Start to purchase. For further steps, you need: 
-* 在您的電腦上安裝 [Metamask](https://metamask.io/)/ 或在手機上用 [TrustWallet ](https://trustwalletapp.com/) 來安裝乙太幣錢包。
+* Download the [Metamask](https://metamask.io/)/ and save in your PC or Download the [TrustWallet ](https://trustwalletapp.com/) n save in any Mobile devises. To install the ETH system. 
 
-Download the [Metamask](https://metamask.io/)/ and save in your PC or Download the [TrustWallet ](https://trustwalletapp.com/) n save in any Mobile devises. To install the ETH system. 
-
-# 購買IOE  Purchase IOE Coins via ETH
+# Purchase IOE Coins via ETH
 
 * 請在乙太幣錢包中準備要用來購買IOE的ETH。Purchase IOE Coins via the ETH. 
 
