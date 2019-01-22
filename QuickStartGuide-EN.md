@@ -4,33 +4,33 @@
 
 Here are the contents of [IOE](https://ioelink.net/?lang=zh-TW&page=trade&invite=&) Quick Star Guide
 
-快速跳轉到以下部分：
+
 LET'S GET STARTED:
 
 * [Enter to Trade Market](https://github.com/IOElinkio/dApp-Quick-Start-Guide/wiki/QuickStartGuide-zh_TW#%E9%80%B2%E5%85%A5%E4%BA%A4%E6%98%93%E7%B6%B2%E7%AB%99)
 
 
-* [準備工具](https://github.com/IOElinkio/dApp-Quick-Start-Guide/wiki/QuickStartGuide-zh_TW#%E6%BA%96%E5%82%99%E5%B7%A5%E5%85%B7)
+* [Preparation tools in IOE](https://github.com/IOElinkio/dApp-Quick-Start-Guide/wiki/QuickStartGuide-zh_TW#%E6%BA%96%E5%82%99%E5%B7%A5%E5%85%B7)
 
-Preparation tools in IOE
-* [購買IOE](https://github.com/IOElinkio/dApp-Quick-Start-Guide/wiki/QuickStartGuide-zh_TW#%E8%B3%BC%E8%B2%B7ioe)
 
-Purchase IOE Coins via ETH
-* [販賣IOE](https://github.com/IOElinkio/dApp-Quick-Start-Guide/wiki/QuickStartGuide-zh_TW#%E8%B2%A9%E8%B3%A3ioe)
+* [Purchase IOE Coins via ETH](https://github.com/IOElinkio/dApp-Quick-Start-Guide/wiki/QuickStartGuide-zh_TW#%E8%B3%BC%E8%B2%B7ioe)
 
-Buy the IOE Coins
-* [領取利息](https://github.com/IOElinkio/dApp-Quick-Start-Guide/wiki/QuickStartGuide-zh_TW#%E9%A0%98%E5%8F%96%E5%88%A9%E6%81%AF)
 
-Earn Interest 
-* [加入VIP並享有推獎獎金](https://github.com/IOElinkio/dApp-Quick-Start-Guide/wiki/QuickStartGuide-zh_TW#%E5%8A%A0%E5%85%A5vip%E4%B8%A6%E4%BA%AB%E6%9C%89%E6%8E%A8%E7%8D%8E%E7%8D%8E%E9%87%91)
+* [Sell the IOE Coins](https://github.com/IOElinkio/dApp-Quick-Start-Guide/wiki/QuickStartGuide-zh_TW#%E8%B2%A9%E8%B3%A3ioe)
 
-Join the IOE VIP Club and Earn Bonus!  
-* [推薦連結分享給朋友](https://github.com/IOElinkio/dApp-Quick-Start-Guide/wiki/QuickStartGuide-zh_TW#%E6%8E%A8%E8%96%A6%E9%80%A3%E7%B5%90%E5%88%86%E4%BA%AB%E7%B5%A6%E6%9C%8B%E5%8F%8B)
 
-Share the LINK with Friends
-* [聯繫我們](https://github.com/IOElinkio/dApp-Quick-Start-Guide/wiki/QuickStartGuide-zh_TW#%E8%81%AF%E7%B9%AB%E6%88%91%E5%80%91)
+* [Earn Interest ](https://github.com/IOElinkio/dApp-Quick-Start-Guide/wiki/QuickStartGuide-zh_TW#%E9%A0%98%E5%8F%96%E5%88%A9%E6%81%AF)
 
-Contact US
+
+* [Join the IOE VIP Club and Earn Bonus!  ](https://github.com/IOElinkio/dApp-Quick-Start-Guide/wiki/QuickStartGuide-zh_TW#%E5%8A%A0%E5%85%A5vip%E4%B8%A6%E4%BA%AB%E6%9C%89%E6%8E%A8%E7%8D%8E%E7%8D%8E%E9%87%91)
+
+
+* [Share the LINK with Friends](https://github.com/IOElinkio/dApp-Quick-Start-Guide/wiki/QuickStartGuide-zh_TW#%E6%8E%A8%E8%96%A6%E9%80%A3%E7%B5%90%E5%88%86%E4%BA%AB%E7%B5%A6%E6%9C%8B%E5%8F%8B)
+
+
+* [Contact US](https://github.com/IOElinkio/dApp-Quick-Start-Guide/wiki/QuickStartGuide-zh_TW#%E8%81%AF%E7%B9%AB%E6%88%91%E5%80%91)
+
+
 
 
 ***
