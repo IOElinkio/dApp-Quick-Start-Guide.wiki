@@ -56,11 +56,11 @@ You can visit [IOE Website](https://ioelink.net/?lang=zh-TW&page=trade&invite=&)
 * Visit [IOE Website](https://ioelink.net/?page=trade&invite=&) and Purchase IOE Coins as down below:
 ![](https://github.com/IOElinkio/dApp-Quick-Start-Guide/blob/master/img-en/buy-en.jpg?raw=true)
 
-# Buy the IOE Coins
+# Sell the IOE Coins
 
-* Please purchase enough IOE. 
-* Visit [IOE Website](https://ioelink.net/?page=trade&invite=&)Buy the IOE coins as down below:
-![](https://github.com/IOElinkio/dApp-Quick-Start-Guide/blob/master/img-en/buy-en.jpg?raw=true)
+* Please sell enough IOE. 
+* Visit [IOE Website](https://ioelink.net/?page=trade&invite=&)Sell the IOE coins as down below:
+![](https://github.com/IOElinkio/dApp-Quick-Start-Guide/blob/master/img-en/sell-en.jpg?raw=true)
 
 
 # Earn Interest
