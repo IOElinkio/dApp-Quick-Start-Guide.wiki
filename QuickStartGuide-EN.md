@@ -60,7 +60,7 @@ You can visit [IOE Website](https://ioelink.net/?lang=zh-TW&page=trade&invite=&)
 
 * Please sell enough IOE. 
 * Visit [IOE Website](https://ioelink.net/?page=trade&invite=&)Sell the IOE coins as down below:
-![](https://github.com/IOElinkio/dApp-Quick-Start-Guide/blob/master/img-en/sell-en.jpg?raw=true)
+![](https://github.com/IOElinkio/dApp-Quick-Start-Guide/blob/master/img-en/Sell-en.jpg?raw=true)
 
 
 # Earn Interest
