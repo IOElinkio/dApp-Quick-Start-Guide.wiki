@@ -14,6 +14,8 @@
 * [領取利息](https://github.com/IOElinkio/dApp-Quick-Start-Guide/wiki/QuickStartGuide-zh_TW#%E9%A0%98%E5%8F%96%E5%88%A9%E6%81%AF)
 * [加入VIP並享有推獎獎金](https://github.com/IOElinkio/dApp-Quick-Start-Guide/wiki/QuickStartGuide-zh_TW#%E5%8A%A0%E5%85%A5vip%E4%B8%A6%E4%BA%AB%E6%9C%89%E6%8E%A8%E7%8D%8E%E7%8D%8E%E9%87%91)
 * [推薦連結分享給朋友](https://github.com/IOElinkio/dApp-Quick-Start-Guide/wiki/QuickStartGuide-zh_TW#%E6%8E%A8%E8%96%A6%E9%80%A3%E7%B5%90%E5%88%86%E4%BA%AB%E7%B5%A6%E6%9C%8B%E5%8F%8B)
+* [提領推薦獎金](https://github.com/IOElinkio/dApp-Quick-Start-Guide/wiki/QuickStartGuide-zh_TW#%E6%8F%90%E9%A0%98%E6%8E%A8%E8%96%A6%E7%8D%8E%E9%87%91)
+* [金流分佈和手續費](https://github.com/IOElinkio/dApp-Quick-Start-Guide/wiki/QuickStartGuide-zh_TW#%E9%87%91%E6%B5%81%E5%88%86%E4%BD%88%E5%92%8C%E6%89%8B%E7%BA%8C%E8%B2%BB)
 * [聯繫我們](https://github.com/IOElinkio/dApp-Quick-Start-Guide/wiki/QuickStartGuide-zh_TW#%E8%81%AF%E7%B9%AB%E6%88%91%E5%80%91)
 
 
