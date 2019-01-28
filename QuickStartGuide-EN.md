@@ -2,18 +2,18 @@
 
 
 
-Here are the contents of [IOE](https://ioelink.net/?lang=zh-TW&page=trade&invite=&) Quick Star Guide
+Here are the contents of [IOE](https://ioelink.net/?page=trade&invite=&) Quick Star Guide
 
 
 LET'S GET STARTED:
 
-* [Enter to Trade Market](https://github.com/IOElinkio/dApp-Quick-Start-Guide/wiki/QuickStartGuide-en#%E9%80%B2%E5%85%A5%E4%BA%A4%E6%98%93%E7%B6%B2%E7%AB%99)
+* [Enter to Trade Market](https://github.com/IOElinkio/dApp-Quick-Start-Guide/wiki/QuickStartGuide-EN#enter-to-trade-market)
 
 
-* [Preparation tools in IOE](https://github.com/IOElinkio/dApp-Quick-Start-Guide/wiki/QuickStartGuide-en#%E6%BA%96%E5%82%99%E5%B7%A5%E5%85%B7)
+* [Preparation tools in IOE](https://github.com/IOElinkio/dApp-Quick-Start-Guide/wiki/QuickStartGuide-EN#preparation-tools-in-ioe)
 
 
-* [Purchase IOE Coins via ETH](https://github.com/IOElinkio/dApp-Quick-Start-Guide/wiki/QuickStartGuide-en#%E8%B3%BC%E8%B2%B7ioe)
+* [Purchase IOE Coins via ETH](https://github.com/IOElinkio/dApp-Quick-Start-Guide/wiki/QuickStartGuide-EN#purchase-ioe-coins-via-eth)
 
 
 * [Sell the IOE Coins](https://github.com/IOElinkio/dApp-Quick-Start-Guide/wiki/QuickStartGuide-en#%E8%B2%A9%E8%B3%A3ioe)
