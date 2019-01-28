@@ -24,7 +24,7 @@
 有以下两种方法:
 * 可以点这个连结做合约交易 : [合约交易连结](https://ioelink.net/?lang=zh-TW&page=trade&invite=&)
 * 也可以从首页 [https://ioelink.net/](https://ioelink.net/)之后点击"交易",如下图所示
-![](https://github.com/IOElinkio/dApp-Quick-Start-Guide/blob/master/img-zh_TW/goTrading-zh_TW.jpg?raw=true)
+![](https://github.com/IOElinkio/dApp-Quick-Start-Guide/blob/master/img-zh/goTrading-zh.jpg?raw=true)
 
 
 # 准备工具
@@ -36,20 +36,20 @@
 # 购买IOE
 * 请在乙太币钱包中准备要用来购买IOE的ETH。
 * 访问[IOE交易网站](https://ioelink.net/?lang=zh-TW&page=trade&invite=&)购买IOE代币如下图所示。
-![](https://github.com/IOElinkio/dApp-Quick-Start-Guide/blob/master/img-zh_TW/buy-zh_TW.jpg?raw=true)
+![](https://github.com/IOElinkio/dApp-Quick-Start-Guide/blob/master/img-zh/buy-zh.jpg?raw=true)
 
 
 
 # 贩卖IOE
 * 请先购买足够的IOE。
 * 访问[IOE交易网站](https://ioelink.net/?lang=zh-TW&page=trade&invite=&)贩卖IOE代币如下图所示。
-![](https://github.com/IOElinkio/dApp-Quick-Start-Guide/blob/master/img-zh_TW/buy-zh_TW.jpg?raw=true)
+![](https://github.com/IOElinkio/dApp-Quick-Start-Guide/blob/master/img-zh/buy-zh.jpg?raw=true)
 
 # 领取利息
 只要用户持有IOE在乙太币钱包中,每个礼拜都可以依股份获得交易手续费的分红
 * 请先购买足够的IOE。
 * 访问[IOE交易网站](https://ioelink.net/?lang=zh-TW&page=trade&invite=&)领取利息如下图所示。
-![](https://github.com/IOElinkio/dApp-Quick-Start-Guide/blob/master/img-zh_TW/interest-zh_TW.jpg?raw=true)
+![](https://github.com/IOElinkio/dApp-Quick-Start-Guide/blob/master/img-zh/interest-zh.jpg?raw=true)
 
 # 加入VIP并享有推奖奖金
 加入IOE的VIP系统可以有以下优惠
@@ -57,23 +57,23 @@
 * 之后可以推荐用户加入，本身可以获得推荐的用户手续费的33.33%当红利奖金
 如何成为VIP的一员,请循下面步骤
 1. 到推荐的页面如下图所示 ,或直接点此[连结](http://localhost:3000/?page=trade&invite=&hashTag=goGainsReferrals)
-![](https://github.com/IOElinkio/dApp-Quick-Start-Guide/blob/master/img-zh_TW/goVip-zh_TW.jpg?raw=true)
+![](https://github.com/IOElinkio/dApp-Quick-Start-Guide/blob/master/img-zh/goVip-zh.jpg?raw=true)
 2. 至少在钱包中准备 0.02 ETH
 3. 取得自己的邀请码,照下面图示完成步骤
-![](https://github.com/IOElinkio/dApp-Quick-Start-Guide/blob/master/img-zh_TW/tobeVip-zh_TW.jpg)
+![](https://github.com/IOElinkio/dApp-Quick-Start-Guide/blob/master/img-zh/tobeVip-zh.jpg)
 4. 分享邀请连结给要分享的朋友,透过此连结购买成功,就会永久成为推荐用户,该用户也可以获得33.33%的手续费回馈
-![](https://github.com/IOElinkio/dApp-Quick-Start-Guide/blob/master/img-zh_TW/shareVip-zh_TW.jpg)
+![](https://github.com/IOElinkio/dApp-Quick-Start-Guide/blob/master/img-zh/shareVip-zh.jpg)
 
 # 推荐连结分享给朋友
 1. 只要是透过推荐连结购买IOE可获得33.33%的手续费折购,推荐方也可以获得33.33%推荐奖金,并且也可以成为VIP
 2. 将推荐连结用浏览器打开,并确定连结有推荐码
-![](https://github.com/IOElinkio/dApp-Quick-Start-Guide/blob/master/img-zh_TW/shareLink-zh_TW.jpg)
-3. 确定后去[购买IOE](https://github.com/IOElinkio/dApp-Quick-Start-Guide/wiki/QuickStartGuide-zh_TW#%E8%B3%BC%E8%B2%B7ioe)
+![](https://github.com/IOElinkio/dApp-Quick-Start-Guide/blob/master/img-zh/shareLink-zh.jpg)
+3. 确定后去[购买IOE](https://github.com/IOElinkio/dApp-Quick-Start-Guide/wiki/QuickStartGuide-zh#%E8%B3%BC%E8%B2%B7ioe)
 就可以成为有推荐优惠的用户
 
 # 提领推荐奖金
 有关VIP回馈,或是你的推荐用户的回馈奖金都回存在推奖奖金里,如要提领请如下图的步骤操作
-![](https://github.com/IOElinkio/dApp-Quick-Start-Guide/blob/master/img-zh_TW/withdrawal-zh_TW.jpg?raw=true)
+![](https://github.com/IOElinkio/dApp-Quick-Start-Guide/blob/master/img-zh/withdrawal-zh.jpg?raw=true)
 
 # 金流分布和手续费
 ## 购买IOE
