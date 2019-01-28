@@ -16,19 +16,22 @@ LET'S GET STARTED:
 * [Purchase IOE Coins via ETH](https://github.com/IOElinkio/dApp-Quick-Start-Guide/wiki/QuickStartGuide-EN#purchase-ioe-coins-via-eth)
 
 
-* [Sell the IOE Coins](https://github.com/IOElinkio/dApp-Quick-Start-Guide/wiki/QuickStartGuide-en#%E8%B2%A9%E8%B3%A3ioe)
+* [Sell the IOE Coins](https://github.com/IOElinkio/dApp-Quick-Start-Guide/wiki/QuickStartGuide-EN#sell-the-ioe-coins)
 
 
-* [Earn Interest ](https://github.com/IOElinkio/dApp-Quick-Start-Guide/wiki/QuickStartGuide-en#%E9%A0%98%E5%8F%96%E5%88%A9%E6%81%AF)
+* [Earn Interest ](https://github.com/IOElinkio/dApp-Quick-Start-Guide/wiki/QuickStartGuide-EN#earn-interest)
 
 
-* [Join the IOE VIP Club and Earn Bonus!  ](https://github.com/IOElinkio/dApp-Quick-Start-Guide/wiki/QuickStartGuide-en#%E5%8A%A0%E5%85%A5vip%E4%B8%A6%E4%BA%AB%E6%9C%89%E6%8E%A8%E7%8D%8E%E7%8D%8E%E9%87%91)
+* [Join the IOE VIP Club and Earn Bonus!  ](https://github.com/IOElinkio/dApp-Quick-Start-Guide/wiki/QuickStartGuide-EN#join-the-ioe-vip-club-and-earn-bonus)
 
 
-* [Share the LINK with Friends](https://github.com/IOElinkio/dApp-Quick-Start-Guide/wiki/QuickStartGuide-en#%E6%8E%A8%E8%96%A6%E9%80%A3%E7%B5%90%E5%88%86%E4%BA%AB%E7%B5%A6%E6%9C%8B%E5%8F%8B)
+* [Share the LINK with Friends](https://github.com/IOElinkio/dApp-Quick-Start-Guide/wiki/QuickStartGuide-EN#share-the-link-with-friends)
 
+* [Withdraw the reward](https://github.com/IOElinkio/dApp-Quick-Start-Guide/wiki/QuickStartGuide-EN#withdraw-the-reward)
 
-* [Contact US](https://github.com/IOElinkio/dApp-Quick-Start-Guide/wiki/QuickStartGuide-en#%E8%81%AF%E7%B9%AB%E6%88%91%E5%80%91)
+* [Cash flows and transaction fees](https://github.com/IOElinkio/dApp-Quick-Start-Guide/wiki/QuickStartGuide-EN#cash-flows-and-transaction-fees)
+
+* [Contact US](https://github.com/IOElinkio/dApp-Quick-Start-Guide/wiki/QuickStartGuide-EN#contact-us)
 
 
 
